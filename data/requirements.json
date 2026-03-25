@@ -1,0 +1,93 @@
+{
+  "required_documents": [
+    {
+      "id": "transcript",
+      "name": "Transcript of Records (TOR)",
+      "description": "Official TOR from previous school, must be authenticated.",
+      "accepted_formats": ["pdf", "jpg", "png"],
+      "required_for": ["all"]
+    },
+    {
+      "id": "birth_certificate",
+      "name": "PSA Birth Certificate",
+      "description": "Philippine Statistics Authority issued birth certificate (not NSO).",
+      "accepted_formats": ["pdf", "jpg", "png"],
+      "required_for": ["all"]
+    },
+    {
+      "id": "good_moral",
+      "name": "Certificate of Good Moral Character",
+      "description": "Signed and sealed by the principal or registrar of previous school.",
+      "accepted_formats": ["pdf", "jpg", "png"],
+      "required_for": ["all"]
+    },
+    {
+      "id": "government_id",
+      "name": "Valid Government-Issued ID",
+      "description": "Any valid government ID (passport, PhilSys, driver's license, UMID). Must not be expired.",
+      "accepted_formats": ["pdf", "jpg", "png"],
+      "required_for": ["all"]
+    },
+    {
+      "id": "photos",
+      "name": "2x2 ID Photos",
+      "description": "At least 4 pieces, recent, white background, no eyeglasses.",
+      "accepted_formats": ["jpg", "png"],
+      "required_for": ["all"]
+    },
+    {
+      "id": "medical_certificate",
+      "name": "Medical Certificate",
+      "description": "Issued by a licensed physician within the last 6 months.",
+      "accepted_formats": ["pdf", "jpg", "png"],
+      "required_for": ["all"]
+    },
+    {
+      "id": "honorable_dismissal",
+      "name": "Certificate of Honorable Dismissal",
+      "description": "Required for transferees only.",
+      "accepted_formats": ["pdf", "jpg", "png"],
+      "required_for": ["transferee"]
+    },
+    {
+      "id": "form_138",
+      "name": "Form 138 (Report Card)",
+      "description": "Required for incoming freshmen from Senior High School.",
+      "accepted_formats": ["pdf", "jpg", "png"],
+      "required_for": ["freshman"]
+    }
+  ],
+  "gpa_scale": {
+    "description": "Philippine grading scale where 1.0 is highest and 5.0 is failing.",
+    "minimum_admission_gpa": 2.5,
+    "latin_honors": {
+      "summa_cum_laude": 1.2,
+      "magna_cum_laude": 1.45,
+      "cum_laude": 1.75
+    }
+  },
+  "programs": [
+    "BS Computer Science",
+    "BS Information Technology",
+    "BS Computer Engineering",
+    "BS Electronics Engineering",
+    "BS Civil Engineering",
+    "BS Mechanical Engineering",
+    "BS Business Administration",
+    "BS Accountancy",
+    "AB Communication",
+    "BS Psychology",
+    "BS Nursing",
+    "BS Education"
+  ],
+  "milestones": [
+    "documents_submitted",
+    "documents_verified",
+    "entrance_exam_scheduled",
+    "entrance_exam_passed",
+    "enrollment_form_submitted",
+    "payment_confirmed",
+    "id_released",
+    "enrolled"
+  ]
+}
